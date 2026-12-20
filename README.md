@@ -12,7 +12,8 @@ Lates-garage/
 ├── data/          (Julkinen staattinen JSON-data)
 ├── src/           (Staattisen verkkosivun lähdekoodi)
 ├── scripts/       (Rakennusaikaiset skriptit)
-└── tests/         (Testit)
+├── tests/         (Testit)
+└── pyproject.toml   (TOML-konfiguraatio, PEP 518)
 ```
 
 ## Huomioitavaa

@@ -10,3 +10,4 @@ Toteutuksien suunnittelu, toteutus ja koodin laatiminen. Ei ole automaattisia su
 
 - Toteutustiedostoissa ei ole automaattisia suosituksia.
 - Kaikki ohjeet ja tietotiedot ovat jo dokumentatsi repositorio `lates-garage-docs`.
+- Rakennusaikaiset konfiguraatiotiedostot: pyproject.toml (TOML-muoto, PEP 518)

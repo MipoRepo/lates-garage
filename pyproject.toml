@@ -1,0 +1,18 @@
+# Pyproject-tiedosto — Late's Garage (toteutus)
+# TOML-muoto: https://peps.python.org/pep-0518/
+# Tämä tiedosto kuvailee projektin teknologia-pinan ja on osa rakennusaikaisia tiedostoja.
+
+[project]
+name = "late-s-garage-toteutus"
+version = "3.0.0"
+description = "Late's Garage -toteutusrepositorio (koodit ja tekniset toiminnot)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "All rights reserved" }
+authors = [
+  { name = "Late's Garage" },
+]
+classifiers = [
+  "Programming Language :: HTML",
+  "Programming Language :: JSON",
+]
